@@ -1,0 +1,22 @@
+{
+  "launches": [
+    {"id": "l1", "name": "FalconSat",        "date_utc": "2006-03-24T22:30:00.000Z", "success": false, "rocket": "r1", "launchpad": "p1"},
+    {"id": "l2", "name": "DemoSat",          "date_utc": "2007-03-21T01:10:00.000Z", "success": false, "rocket": "r1", "launchpad": "p1"},
+    {"id": "l3", "name": "Trailblazer",      "date_utc": "2008-08-03T03:34:00.000Z", "success": true,  "rocket": "r1", "launchpad": "p1"},
+    {"id": "l4", "name": "RatSat",           "date_utc": "2008-09-28T23:15:00.000Z", "success": true,  "rocket": "r1", "launchpad": "p1"},
+    {"id": "l5", "name": "CRS-1",            "date_utc": "2012-10-08T00:35:00.000Z", "success": true,  "rocket": "r2", "launchpad": "p2"},
+    {"id": "l6", "name": "CRS-2",            "date_utc": "2013-03-01T19:10:00.000Z", "success": true,  "rocket": "r2", "launchpad": "p2"},
+    {"id": "l7", "name": "Cassiope",         "date_utc": "2013-09-29T16:00:00.000Z", "success": true,  "rocket": "r2", "launchpad": "p3"},
+    {"id": "l8", "name": "Orbcomm-OG2-M1",   "date_utc": "2014-07-14T15:15:00.000Z", "success": true,  "rocket": "r2", "launchpad": "p2"},
+    {"id": "l9", "name": "DSCOVR",           "date_utc": "2015-02-11T23:03:00.000Z", "success": true,  "rocket": "r2", "launchpad": "p2"},
+    {"id": "l10","name": "ABS-3A",           "date_utc": "2015-03-02T03:50:00.000Z", "success": true,  "rocket": "r2", "launchpad": "p2"},
+    {"id": "l11","name": "Crew Dragon Demo", "date_utc": "2020-05-30T19:22:00.000Z", "success": true,  "rocket": "r3", "launchpad": "p2"},
+    {"id": "l12","name": "Starlink-1",       "date_utc": "2019-05-24T02:30:00.000Z", "success": true,  "rocket": "r3", "launchpad": "p2"},
+    {"id": "l13","name": "Zuma",             "date_utc": "2018-01-08T01:00:00.000Z", "success": false, "rocket": "r3", "launchpad": "p2"}
+  ],
+  "rockets": [
+    {"id": "r1", "name": "Falcon 1", "type": "rocket", "active": false},
+    {"id": "r2", "name": "Falcon 9", "type": "rocket", "active": true},
+    {"id": "r3", "name": "Falcon Heavy", "type": "rocket", "active": true}
+  ]
+}
