@@ -1,0 +1,12 @@
+[
+  {"cca3": "CHN", "name": {"common": "China"}, "capital": ["Beijing"], "region": "Asia", "subregion": "Eastern Asia", "population": 1411778724, "area": 9706961},
+  {"cca3": "IND", "name": {"common": "India"}, "capital": ["New Delhi"], "region": "Asia", "subregion": "Southern Asia", "population": 1417662593, "area": 3287590},
+  {"cca3": "USA", "name": {"common": "United States"}, "capital": ["Washington, D.C."], "region": "Americas", "subregion": "Northern America", "population": 331002651, "area": 9629091},
+  {"cca3": "IDN", "name": {"common": "Indonesia"}, "capital": ["Jakarta"], "region": "Asia", "subregion": "South-Eastern Asia", "population": 273523615, "area": 1904569},
+  {"cca3": "PAK", "name": {"common": "Pakistan"}, "capital": ["Islamabad"], "region": "Asia", "subregion": "Southern Asia", "population": 220892340, "area": 881912},
+  {"cca3": "BRA", "name": {"common": "Brazil"}, "capital": ["Brasilia"], "region": "Americas", "subregion": "South America", "population": 212559417, "area": 8515767},
+  {"cca3": "NGA", "name": {"common": "Nigeria"}, "capital": ["Abuja"], "region": "Africa", "subregion": "Western Africa", "population": 206139589, "area": 923768},
+  {"cca3": "RUS", "name": {"common": "Russia"}, "capital": ["Moscow"], "region": "Europe", "subregion": "Eastern Europe", "population": 144104080, "area": 17124442},
+  {"cca3": "FRA", "name": {"common": "France"}, "capital": ["Paris"], "region": "Europe", "subregion": "Western Europe", "population": 67391582, "area": 551695},
+  {"cca3": "AUS", "name": {"common": "Australia"}, "capital": ["Canberra"], "region": "Oceania", "subregion": "Australia and New Zealand", "population": 25687041, "area": 7692024}
+]

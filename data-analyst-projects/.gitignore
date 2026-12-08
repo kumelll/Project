@@ -1,0 +1,6 @@
+# Generated SQLite databases (created when you run the projects)
+**/data.db
+
+# Python caches
+__pycache__/
+*.pyc
